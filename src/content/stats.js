@@ -1,17 +1,17 @@
 export const stats = {
-  questionsSolved: 2143,
-  dsaProblems: 2109,
-  activeDays: 681,
-  contestsAttended: 18,
+  questionsSolved: 2539,
+  dsaProblems: 2511,
+  activeDays: 868,
+  contestsAttended: 28,
   platforms: {
     leetcode: {
       rating: 1916,
     },
     codechef: {
-      rating: 1522,
+      rating: 1622,
     },
     codeforces: {
-      rating: 675,
+      rating: 1228,
     },
   },
 };
