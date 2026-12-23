@@ -1,18 +1,19 @@
 export const aboutContent = {
   paragraphs: [
-    "I am a software engineer focused on backend engineering, algorithms, and computer science foundations. I like turning difficult problems into clear, maintainable systems.",
-    "Alongside backend and database-driven applications, I build practical AI/ML and computer-vision projects. My approach is grounded in clean architecture, performance, and real-world impact.",
+    "I am a software engineer interested in building reliable backend systems and solving challenging algorithmic problems. I enjoy understanding how things work internally and turning complex problems into efficient, maintainable solutions.",
+
+    "My interests span backend engineering, database systems, data structures and algorithms, and computer science fundamentals. Alongside problem solving, I build practical applications and explore AI/ML, focusing on writing clean code and developing a deeper understanding of the systems I build.",
   ],
   focus: [
     "Backend Engineering",
-    "Algorithms & Problem Solving",
-    "CS / Systems Foundations",
-    "Applied AI / ML",
+    "Data Structures & Algorithms",
+    "Computer Science & Systems",
+    "Database Design & Architecture",
   ],
   current: [
-    "Deepening backend engineering",
+    "Strengthening backend engineering skills",
     "Exploring scalable system design",
-    "Building algorithmic problem-solving depth",
-    "Turning ideas into working software",
+    "Advancing competitive programming",
+    "Building reliable, maintainable software",
   ],
 };
